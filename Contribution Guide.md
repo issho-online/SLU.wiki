@@ -24,6 +24,7 @@ Cloning copies the repository files (and commit history) from GitHub to your loc
 
 # Step 5: Edit Code
 Make changes to the code
+
 ![Edit Code](https://drive.google.com/uc?id=1kZGcTIOiPGuLtR_PT81edSxJuuk3coCC)
 
 # Step 6: Push Code
