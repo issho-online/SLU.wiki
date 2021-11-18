@@ -41,3 +41,23 @@ Click the green Compare & pull request button to begin the pull request.
 (Alternatively, if you don't see this highlighted area, you can switch to your branch using the Branch button and then click the New pull request button.)
 
 ![Pull Request](https://drive.google.com/uc?id=1qPuSg_DcgLlSQ_dh_A3I4ODudPcmImka)
+
+# Step 8: Create the pull request
+![Submit Pull Request](https://drive.google.com/uc?id=163rnw16-XzItztL1KjguYuxgrCuak-nQ)
+
+1. Make sure base is pointed to Main Repository
+2. Make sure head is pointed at the branch you just made
+3. Is your commit message
+4. Is where you will describe what you have changed
+5. Make sure this is checked so Maintainers can edit your code if needed
+6. Submit your request
+
+# Step 9: Congratulations!
+
+![You Contributed](https://drive.google.com/uc?id=1-1lMWLs0R7FpJtCSSjsryUfmaIVMPhBB)
+
+You have now contributed to an Open Source Project! Thank you for helping grow our community! You are helping build a community that will empower people on their journey to learning!! :heart
+
+# Step 10: Repeat
+
+Next time you want to contribute all you have to do is start from step 4.4 (`git pull upstream main`)
