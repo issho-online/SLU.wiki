@@ -56,7 +56,7 @@ Click the green Compare & pull request button to begin the pull request.
 
 ![You Contributed](https://drive.google.com/uc?id=1-1lMWLs0R7FpJtCSSjsryUfmaIVMPhBB)
 
-You have now contributed to an Open Source Project! Thank you for helping grow our community! You are helping build a community that will empower people on their journey to learning!! :heart
+You have now contributed to an Open Source Project! Thank you for helping grow our community! You are helping build a community that will empower people on their journey to learning!! :heart:
 
 # Step 10: Repeat
 
