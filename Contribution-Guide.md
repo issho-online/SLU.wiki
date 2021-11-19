@@ -32,6 +32,12 @@ Where it says "Local Path," you can choose where you would like GitHub to clone 
 
 Once you've selected a path, click "clone." Cloning will copy the repository's files for Issho-online (and its commit history) from GitHub to your device and it will have the same name as the main repository.
 
+# Important 
+
+From here, it's crucial that you have an understanding of how git works to understand the rest of the tutorial. If you are a complete beginner, I highly recommend Colt Steele's beginner-friendly video on [git](https://www.youtube.com/watch?v=USjZcfj8yxE).
+
+Once you understand some basic commands, you can proceed with the rest of the tutorial.
+
 # Part 4: Next Steps
 
 ![Next Steps](https://drive.google.com/uc?id=15UorOGbTNmcrwmJi2gdcAdrJuQVGRaNo)
