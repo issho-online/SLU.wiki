@@ -12,17 +12,19 @@ Sign in to your GitHub account on both your web browser and on GitHub Desktop.
 Next, you need to create a copy of the project's repository in your GitHub account in your web browser.
 
 Go to [Issho-online's repository](https://github.com/issho-online/issho), then "fork" it by clicking the Fork button in the upper right corner.
-In the upper left corner, you will see that you are now looking at a repository in your account:
 
 ![How to Fork](https://drive.google.com/uc?id=1M4r3mDCuPxpZYdsb5YxPQMvX47r7dAEc)
 
 # Part 3: Cloning the Repository 
 
-While you are still in your copy of the project's repository, click on the green "Code" button, then copy the URL.
+In the upper left corner, you will see that you are now looking at a repository in your account:
 
 ![How to Clone](https://drive.google.com/uc?id=1IPOwXkQNIVGAFQZ5rEDzK8s53-sdnf7I)
 
+While you are still in your copy of the project's repository, click on the green "Code" button, then copy the URL.
+
 Next, go to GitHub Desktop on your local machine. Go to "File," then click "Clone a repository." 
+
 This will bring up a dialog box that gives you the option to Clone a repository from GitHub.com, GitHub Enterprise, or URL. Click the "URL" tab.
 Where it says "Repository URL or GitHub username and repository," you will paste the URL you copied in Part 2 in the input field immediately below it.
 
