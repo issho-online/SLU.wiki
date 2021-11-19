@@ -20,6 +20,8 @@ In the upper left corner, you will see that you are now looking at a repository 
 
 While you are still in your copy of the project's repository, click on the green "Code" button, then copy the URL.
 
+![How to Clone](https://drive.google.com/uc?id=1IPOwXkQNIVGAFQZ5rEDzK8s53-sdnf7I)
+
 Next, go to GitHub Desktop on your local machine. Go to "File," then click "Clone a repository." 
 This will bring up a dialog box that gives you the option to Clone a repository from GitHub.com, GitHub Enterprise, or URL. Click the "URL" tab.
 Where it says "Repository URL or GitHub username and repository," you will paste the URL you copied in Part 2 in the input field immediately below it.
@@ -27,8 +29,6 @@ Where it says "Repository URL or GitHub username and repository," you will paste
 Where it says "Local Path," you can choose where you would like GitHub to clone Issho-online's repository to your desktop. If you're new to this, a word of caution: you should *not* create a repository on your desktop (in other words - do not make a Desktop shortcut for convenience). Try to place it somewhere else that will allow you to find it easily.
 
 Once you've selected a path, click "clone." Cloning will copy the repository's files for Issho-online (and its commit history) from GitHub to your device and it will have the same name as the main repository.
-
-![How to Clone](https://drive.google.com/uc?id=1IPOwXkQNIVGAFQZ5rEDzK8s53-sdnf7I)
 
 # Part 4: Next Steps
 
